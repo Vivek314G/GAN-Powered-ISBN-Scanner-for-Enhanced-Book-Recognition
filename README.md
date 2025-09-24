@@ -1,0 +1,1 @@
+# GAN-Powered-ISBN-Scanner-for-Enhanced-Book-Recognition
